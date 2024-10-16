@@ -8,6 +8,9 @@
 <summary>3주차 Tech Post</summary>
 <div markdown="1">
 
+- [React-slick 라이브러리 사용하기](https://daydream-sy.tistory.com/155)
+- [react Icons(리액트 아이콘) 사용하기](https://daydream-sy.tistory.com/162)
+
 </div>
 </details>
 
