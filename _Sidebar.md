@@ -10,6 +10,8 @@
 
 - [React-slick 라이브러리 사용하기](https://daydream-sy.tistory.com/155)
 - [react Icons(리액트 아이콘) 사용하기](https://daydream-sy.tistory.com/162)
+- [React - CRA에서 Vite로 마이그레이션하기](https://daydream-sy.tistory.com/348)
+
 
 </div>
 </details>
