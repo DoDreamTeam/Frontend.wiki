@@ -36,5 +36,8 @@
 <summary>6주차 Tech Post</summary>
 <div markdown="1">
 
+- [Redis란 무엇인가?](https://daydream-sy.tistory.com/363)
+- [[React] 도메인 이동 막기 (Protected Route)](https://daydream-sy.tistory.com/364)
+
 </div>
 </details>
