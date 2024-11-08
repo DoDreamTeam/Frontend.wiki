@@ -28,6 +28,7 @@
 <summary>5주차 Tech Post</summary>
 <div markdown="1">
 
+- [useContext 사용해서 전역에서 유저 정보 가져오기](https://daydream-sy.tistory.com/361)
 
 </div>
 </details>
@@ -36,7 +37,6 @@
 <summary>6주차 Tech Post</summary>
 <div markdown="1">
 
-- [Redis란 무엇인가?](https://daydream-sy.tistory.com/363)
 - [[React] 도메인 이동 막기 (Protected Route)](https://daydream-sy.tistory.com/364)
 
 </div>
